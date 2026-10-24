@@ -1,7 +1,7 @@
 {
-	"name": "obsidian-sample-plugin",
-	"version": "1.0.0",
-	"description": "This is a sample plugin for Obsidian (https://obsidian.md)",
+	"name": "obsidian-goodreads-sync-plugin",
+	"version": "0.1.0",
+	"description": "Sync reading progress from your vault's book notes to Goodreads.",
 	"main": "main.js",
 	"type": "module",
 	"scripts": {

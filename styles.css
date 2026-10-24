@@ -1,8 +1,15 @@
-/*
+.goodreads-shelf-mapping-row .setting-item-control {
+	gap: 6px;
+}
 
-This CSS file will be included with your plugin, and
-available in the app when your plugin is enabled.
+.goodreads-shelf-mapping-row .setting-item-control input[type="text"]:first-child {
+	flex: 1;
+}
 
-If your plugin does not need CSS, delete this file.
+.goodreads-shelf-mapping-row .setting-item-control input[type="text"]:nth-child(2) {
+	flex: 1;
+}
 
-*/
+.goodreads-shelf-mapping-row .setting-item-info {
+	display: none;
+}

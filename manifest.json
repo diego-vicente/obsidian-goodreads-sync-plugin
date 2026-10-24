@@ -1,11 +1,10 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
-	"version": "1.0.0",
+	"id": "goodreads-sync",
+	"name": "Goodreads Sync",
+	"version": "0.1.0",
 	"minAppVersion": "0.15.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
-	"isDesktopOnly": false
+	"description": "Sync reading progress from your vault's book notes to Goodreads.",
+	"author": "Diego Vicente",
+	"authorUrl": "https://diego.codes",
+	"isDesktopOnly": true
 }
